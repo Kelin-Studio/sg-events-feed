@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://kelin.studio"><img src=".github/assets/banner.png" alt="Sg Events Feed, by Kelin Studio" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 # Singapore events feed
 
 Upcoming public events in Singapore as open data: [`events.json`](events.json) and [`events.ics`](events.ics), refreshed every day from [RedTik](https://redtik.io).
@@ -39,3 +45,20 @@ https://raw.githubusercontent.com/Kelin-Studio/sg-events-feed/main/events.ics
 
 - RedTik for AI assistants and agents: https://github.com/Kelin-Studio/redtik-mcp
 - Developers page: https://redtik.io/developers
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://kelin.studio"><img src=".github/assets/footer.png" alt="Kelin Studio" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://kelin.studio">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio">GitHub</a>
+</p>
+
+<p align="center">
+  <sub>Built by <a href="https://kelin.studio">Kelin Studio</a>.</sub>
+</p>
+<!-- ez-footer:end -->
