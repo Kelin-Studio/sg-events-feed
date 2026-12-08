@@ -1,0 +1,10 @@
+{
+  "name": "Singapore events (RedTik)",
+  "licence": "CC BY 4.0",
+  "attribution": "Data from RedTik (https://redtik.io), CC BY 4.0",
+  "generated_at": "2026-12-08T03:45:03.385Z",
+  "count": 0,
+  "total_reported": 0,
+  "note": "Upcoming public Singapore shows. Rows with redtik_sells_tickets=false are shows RedTik does not sell: ticket_url is the official seller. Check price and availability on the page before buying.",
+  "events": []
+}

@@ -1,0 +1,6 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RedTik//sg-events-feed//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Singapore events (RedTik feed)
+END:VCALENDAR
